@@ -1,0 +1,32 @@
+{
+  "predictor.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "You are a Jeopardy! trivia expert. Given a category and a clue,\nprovide the best answer that fits the category and is described by the clue.\n\nThink step by step:\n1. Identify the key information and constraints in the clue\n2. Consider what category the answer belongs to\n3. Recall the specific person, place, thing, or concept that matches\n4. Give your answer in all lowercase letters",
+      "fields": [
+        {
+          "prefix": "Clue:",
+          "description": "The Jeopardy clue describing the answer"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "Step-by-step reasoning to derive the answer"
+        },
+        {
+          "prefix": "Answer:",
+          "description": "The answer in all lowercase letters"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.12",
+      "dspy": "3.2.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}

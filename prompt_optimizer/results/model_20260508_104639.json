@@ -1,0 +1,32 @@
+{
+  "predictor.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "你是一个专业的舆情监测分析助手。根据文章信息，判断文章的情感调性。\n\n按以下步骤思考：\n1. 提取文章中的关键词和情感词\n2. 判断关键词与监测对象的关联程度\n3. 根据情感词和上下文推断整体情感倾向\n4. 给出最终分类",
+      "fields": [
+        {
+          "prefix": "Article:",
+          "description": "待分析的文章内容，包含标题和正文"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "逐步推理过程：关键词提取→关联判断→情感推断"
+        },
+        {
+          "prefix": "Sentiment:",
+          "description": "情感分类结果，必须是：正面、负面、中性 之一"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.12",
+      "dspy": "3.2.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}

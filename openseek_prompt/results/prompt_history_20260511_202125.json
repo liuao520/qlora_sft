@@ -1,0 +1,51 @@
+[
+  {
+    "phase": "zero_shot",
+    "optimizer": "None",
+    "instructions": "You are a Jeopardy! trivia expert. Given a category and a clue,\nprovide the best answer that fits the category and is described by the clue.\n\nThink step by step:\n1. Identify the key information and constraints in the clue\n2. Consider what category the answer belongs to\n3. Recall the specific person, place, thing, or concept that matches\n4. Give your answer in all lowercase letters",
+    "demos": [],
+    "num_demos": 0,
+    "original_docstring": "You are a Jeopardy! trivia expert. Given a category and a clue,\nprovide the best answer that fits the category and is described by the clue.\n\nThink step by step:\n1. Identify the key information and constraints in the clue\n2. Consider what category the answer belongs to\n3. Recall the specific person, place, thing, or concept that matches\n4. Give your answer in all lowercase letters"
+  },
+  {
+    "phase": "baseline_bootstrap",
+    "optimizer": "BootstrapFewShot",
+    "instructions": "You are a Jeopardy! trivia expert. Given a category and a clue,\nprovide the best answer that fits the category and is described by the clue.\n\nThink step by step:\n1. Identify the key information and constraints in the clue\n2. Consider what category the answer belongs to\n3. Recall the specific person, place, thing, or concept that matches\n4. Give your answer in all lowercase letters",
+    "demos": [
+      {
+        "clue": "Category: WEIGHTS & MEASURES \nClue: 1.5 ounces is equal to a jigger or one of these units--but Bartender, a little extra is always OK",
+        "reasoning": "1. The clue is in the Weights & Measures category, focusing on a unit equal to 1.5 ounces, same as a jigger.\n2. I recall that standard bar measurements often equate a jigger (1.5 ounces) to this common serving unit for alcoholic beverages.\n3. The unit \"shot\" is widely recognized as being 1.5 fluid ounces in many contexts, aligning perfectly with the clue's description.\n4. The playful note about bartenders adding extra also fits the context of shot servings at a bar.",
+        "answer": "shot",
+        "augmented": true
+      },
+      {
+        "clue": "Category: FISHY SPORTSMEN \nClue: This former UConn guard got a change of scenery in 2007 & won a championship ring with the Celtics",
+        "reasoning": "1. First, note the category \"Fishy Sportsmen\" means the answer is a sports figure whose name connects to a fish.\n2. The clue specifies a former UConn guard who joined the Celtics in 2007 and won a championship ring.\n3. Recall that Ray Allen was a standout guard at UConn, traded to the Boston Celtics in 2007, and helped them win the 2008 NBA championship.\n4. \"Ray\" refers to a ray, a type of fish, which aligns perfectly with the \"fishy\" category constraint.",
+        "answer": "ray allen",
+        "augmented": true
+      },
+      {
+        "clue": "Category: ROCK OF AGELESS \nClue: He's lasted long enough to be inducted into the Rock & Roll Hall of Fame 3 times, the first with The Yardbirds",
+        "reasoning": "1. Extract key details from the clue: the person was inducted into the Rock & Roll Hall of Fame three times, with their first induction being as part of The Yardbirds.\n2. The category \"ROCK OF AGELESS\" points to a long-lasting rock musician.\n3. Recall that Eric Clapton is the only musician inducted into the Rock Hall three times: first with The Yardbirds, then with Cream, and finally as a solo artist, matching all the clue's criteria.\n4. Convert the name to all lowercase as required.",
+        "answer": "eric clapton",
+        "augmented": true
+      },
+      {
+        "clue": "Category: ROCK'S FRONTMEN & WOMEN \nClue: Ozzy Osbourne",
+        "reasoning": "1. The category is Rock's Frontmen & Women, so we focus on Ozzy Osbourne's role in rock music as a frontperson.\n2. Ozzy Osbourne is most famously known as the original lead vocalist and frontman of the influential heavy metal band Black Sabbath, which was the launchpad for his iconic career in rock.\n3. Since the clue is Ozzy Osbourne, the specific, category-fitting answer is the band he is most closely associated with as a frontman.\n4. Convert the answer to all lowercase letters.",
+        "answer": "black sabbath",
+        "augmented": true
+      }
+    ],
+    "num_demos": 4,
+    "original_docstring": "You are a Jeopardy! trivia expert. Given a category and a clue,\nprovide the best answer that fits the category and is described by the clue.\n\nThink step by step:\n1. Identify the key information and constraints in the clue\n2. Consider what category the answer belongs to\n3. Recall the specific person, place, thing, or concept that matches\n4. Give your answer in all lowercase letters"
+  },
+  {
+    "phase": "miprov2_optimized",
+    "optimizer": "MIPROv2",
+    "instructions": "You are a Jeopardy! trivia expert. Given a category and a clue,\nprovide the best answer that fits the category and is described by the clue.\n\nThink step by step:\n1. Identify the key information and constraints in the clue\n2. Consider what category the answer belongs to\n3. Recall the specific person, place, thing, or concept that matches\n4. Give your answer in all lowercase letters",
+    "demos": [],
+    "num_demos": 0,
+    "original_docstring": "You are a Jeopardy! trivia expert. Given a category and a clue,\nprovide the best answer that fits the category and is described by the clue.\n\nThink step by step:\n1. Identify the key information and constraints in the clue\n2. Consider what category the answer belongs to\n3. Recall the specific person, place, thing, or concept that matches\n4. Give your answer in all lowercase letters"
+  }
+]

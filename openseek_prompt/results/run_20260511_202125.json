@@ -1,0 +1,54 @@
+{
+  "timestamp": "20260511_202125",
+  "api_model": "ep-20260113115920-pmp69",
+  "dataset": "openseek-7_jeopardy_answer_generation",
+  "samples": {
+    "train": 500,
+    "val": 200,
+    "test": 200,
+    "held_out_test": 200
+  },
+  "results": [
+    {
+      "accuracy": 0.645,
+      "partial_match_rate": 0.195,
+      "effective_score": 0.7425,
+      "total": 200,
+      "exact_matches": 129,
+      "partial_matches": 39,
+      "phase": "zero_shot",
+      "optimizer": "None"
+    },
+    {
+      "accuracy": 0.64,
+      "partial_match_rate": 0.185,
+      "effective_score": 0.7325,
+      "total": 200,
+      "exact_matches": 128,
+      "partial_matches": 37,
+      "phase": "baseline_bootstrap",
+      "optimizer": "BootstrapFewShot"
+    },
+    {
+      "accuracy": 0.645,
+      "partial_match_rate": 0.195,
+      "effective_score": 0.7425,
+      "total": 200,
+      "exact_matches": 129,
+      "partial_matches": 39,
+      "phase": "miprov2_optimized",
+      "optimizer": "MIPROv2"
+    },
+    {
+      "accuracy": 0.0,
+      "partial_match_rate": 0.0,
+      "effective_score": 0.0,
+      "total": 200,
+      "exact_matches": 0,
+      "partial_matches": 0,
+      "phase": "held_out_test"
+    }
+  ],
+  "target_accuracy": 0.5,
+  "target_met": false
+}

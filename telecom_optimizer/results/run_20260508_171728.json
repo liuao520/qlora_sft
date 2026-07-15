@@ -1,0 +1,49 @@
+{
+  "timestamp": "20260508_171728",
+  "api_model": "ep-20260113115920-pmp69",
+  "dataset": "telecom_sentiment",
+  "samples": {
+    "train": 66,
+    "val": 20,
+    "test": 20
+  },
+  "results": [
+    {
+      "accuracy": 0.85,
+      "macro_f1": 0.6120857699805068,
+      "neg_recall": 0.8,
+      "pos_recall": 0.9,
+      "neu_recall": 0.0,
+      "phase": "zero_shot",
+      "optimizer": "None"
+    },
+    {
+      "accuracy": 0.75,
+      "macro_f1": 0.5657894736842105,
+      "neg_recall": 0.9,
+      "pos_recall": 0.6,
+      "neu_recall": 0.0,
+      "phase": "baseline_bootstrap",
+      "optimizer": "BootstrapFewShot"
+    },
+    {
+      "accuracy": 0.85,
+      "macro_f1": 0.6078431372549019,
+      "neg_recall": 1.0,
+      "pos_recall": 0.7,
+      "neu_recall": 0.0,
+      "phase": "miprov2_optimized",
+      "optimizer": "MIPROv2"
+    },
+    {
+      "accuracy": 0.55,
+      "macro_f1": 0.47222222222222215,
+      "neg_recall": 0.6,
+      "pos_recall": 0.5,
+      "neu_recall": 0.0,
+      "phase": "test_final"
+    }
+  ],
+  "neg_recall_target": 0.8,
+  "target_met": false
+}

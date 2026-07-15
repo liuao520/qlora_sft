@@ -1,0 +1,59 @@
+============================================================
+Jeopardy Answer Generation — V2 Optimized Prompt
+============================================================
+
+[System Instructions]
+You are a Jeopardy! champion. Given a category and a clue, provide the
+exact answer that belongs in the category and is described by the clue.
+
+Critical rules for your answer:
+- Use ALL LOWERCASE letters only
+- Match Jeopardy convention: give the most common, concise form
+- Preserve articles like 'the' or 'a' ONLY when part of the standard name
+- Preserve apostrophes in standard spelling
+- Use abbreviations if that is the standard form
+- Give the EXACT answer, not a description or elaboration
+
+[Few-shot Examples (6)]
+
+--- Example 1 (shot) ---
+Input: Category: WEIGHTS & MEASURES 
+Clue: 1.5 ounces is equal to a jigger or one of these units--but Bartender, a little extra is always OK
+Reasoning: 1. Parse the clue: The question asks for a unit of measure equal to 1.5 ounces, equivalent to a jigger, and referenced in a bartending context.
+2. Check category fit: This unit falls under Weights & M
+Answer: shot
+
+--- Example 2 (ray allen) ---
+Input: Category: FISHY SPORTSMEN 
+Clue: This former UConn guard got a change of scenery in 2007 & won a championship ring with the Celtics
+Reasoning: 1. The clue asks for a former UConn basketball guard who joined the Celtics in 2007 and won a championship ring, fitting the "Fishy Sportsmen" category.
+2. Recall that Ray Allen, a UConn alum, was par
+Answer: ray allen
+
+--- Example 3 (eric clapton) ---
+Input: Category: ROCK OF AGELESS 
+Clue: He's lasted long enough to be inducted into the Rock & Roll Hall of Fame 3 times, the first with The Yardbirds
+Reasoning: 1. Parse the clue: Identify a rock musician inducted into the Rock & Roll Hall of Fame three times, with the first induction tied to the band The Yardbirds.
+2. Recall key details: Eric Clapton was ind
+Answer: eric clapton
+
+--- Example 4 (black sabbath) ---
+Input: Category: ROCK'S FRONTMEN & WOMEN 
+Clue: Ozzy Osbourne
+Reasoning: 1. The category is Rock's Frontmen & Women, so we need to identify the key rock band associated with the named frontman, Ozzy Osbourne.
+2. Recall that Ozzy Osbourne rose to mainstream fame as the lead
+Answer: black sabbath
+
+--- Example 5 (new zealand) ---
+Input: Category: BIRDS 
+Clue: Country which is the native habitat of the flightless bird seen here:
+Reasoning: 1. The clue asks for the country that is the native habitat of a specific flightless bird.
+2. Since no image is provided, we rely on the most iconic flightless bird-country pair commonly featured in J
+Answer: new zealand
+
+--- Example 6 (walter cronkite) ---
+Input: Category: TELEVISION HISTORY 
+Clue: He was named to the CBS board of directors after he gave up his news anchor position to Dan Rather
+Reasoning: 1. Parse the clue: Identify a former CBS news anchor who was succeeded by Dan Rather and later joined the CBS board of directors.
+2. Check category fit: The subject is a key figure in television news,
+Answer: walter cronkite

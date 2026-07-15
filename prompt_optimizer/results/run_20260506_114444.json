@@ -1,0 +1,13 @@
+{
+  "timestamp": "20260506_114444",
+  "results": [
+    {
+      "accuracy": 0.7266666666666667,
+      "macro_f1": 0.7231017570000621,
+      "neg_recall": 0.76,
+      "pos_recall": 0.9,
+      "neu_recall": 0.52,
+      "phase": "zero_shot"
+    }
+  ]
+}

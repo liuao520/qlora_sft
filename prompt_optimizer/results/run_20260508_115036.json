@@ -1,0 +1,48 @@
+{
+  "timestamp": "20260508_115036",
+  "api_model": "ep-20260113115920-pmp69",
+  "samples_per_class": {
+    "train": 150,
+    "val": 75,
+    "test": 75
+  },
+  "results": [
+    {
+      "accuracy": 0.7066666666666667,
+      "macro_f1": 0.7036600343895848,
+      "neg_recall": 0.72,
+      "pos_recall": 0.88,
+      "neu_recall": 0.52,
+      "phase": "zero_shot",
+      "optimizer": "None"
+    },
+    {
+      "accuracy": 0.72,
+      "macro_f1": 0.7246280626071567,
+      "neg_recall": 0.6,
+      "pos_recall": 0.76,
+      "neu_recall": 0.8,
+      "phase": "baseline_bootstrap",
+      "optimizer": "BootstrapFewShot"
+    },
+    {
+      "accuracy": 0.7066666666666667,
+      "macro_f1": 0.7036600343895848,
+      "neg_recall": 0.72,
+      "pos_recall": 0.88,
+      "neu_recall": 0.52,
+      "phase": "miprov2_optimized",
+      "optimizer": "MIPROv2"
+    },
+    {
+      "accuracy": 0.7466666666666667,
+      "macro_f1": 0.7317500099454987,
+      "neg_recall": 0.92,
+      "pos_recall": 0.92,
+      "neu_recall": 0.4,
+      "phase": "test_final"
+    }
+  ],
+  "neg_recall_target": 0.8,
+  "target_met": true
+}

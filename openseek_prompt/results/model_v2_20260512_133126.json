@@ -1,0 +1,69 @@
+{
+  "predictor.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "augmented": true,
+        "clue": "Category: WEIGHTS & MEASURES \nClue: 1.5 ounces is equal to a jigger or one of these units--but Bartender, a little extra is always OK",
+        "reasoning": "1. Parse the clue: The question asks for a unit of measure equal to 1.5 ounces, equivalent to a jigger, and referenced in a bartending context.\n2. Check category fit: This unit falls under Weights & Measures as it's a standard volume measurement for beverages.\n3. Recall the precise answer: A standard \"shot\" is widely recognized as a 1.5-ounce unit, matching the jigger measurement mentioned.\n4. Format: Convert to all lowercase as required, with no extra punctuation.",
+        "answer": "shot"
+      },
+      {
+        "augmented": true,
+        "clue": "Category: FISHY SPORTSMEN \nClue: This former UConn guard got a change of scenery in 2007 & won a championship ring with the Celtics",
+        "reasoning": "1. The clue asks for a former UConn basketball guard who joined the Celtics in 2007 and won a championship ring, fitting the \"Fishy Sportsmen\" category.\n2. Recall that Ray Allen, a UConn alum, was part of the Celtics' 2007 offseason acquisitions that led to the 2008 NBA championship.\n3. The category ties in because \"ray\" refers to a type of fish, making him a \"fishy sportsman.\"\n4. Format the answer as all lowercase, concise form.",
+        "answer": "ray allen"
+      },
+      {
+        "augmented": true,
+        "clue": "Category: ROCK OF AGELESS \nClue: He's lasted long enough to be inducted into the Rock & Roll Hall of Fame 3 times, the first with The Yardbirds",
+        "reasoning": "1. Parse the clue: Identify a rock musician inducted into the Rock & Roll Hall of Fame three times, with the first induction tied to the band The Yardbirds.\n2. Recall key details: Eric Clapton was inducted first as a member of The Yardbirds, then with his band Cream, and finally as a solo artist—meeting the three-induction requirement.\n3. Verify fit with the category: As a long-lasting, iconic rock figure, he aligns with the \"Rock of Ageless\" theme.\n4. Format the answer to follow Jeopardy rules: all lowercase, concise form.",
+        "answer": "eric clapton"
+      },
+      {
+        "augmented": true,
+        "clue": "Category: ROCK'S FRONTMEN & WOMEN \nClue: Ozzy Osbourne",
+        "reasoning": "1. The category is Rock's Frontmen & Women, so we need to identify the key rock band associated with the named frontman, Ozzy Osbourne.\n2. Recall that Ozzy Osbourne rose to mainstream fame as the lead vocalist (frontman) of the iconic rock/heavy metal band Black Sabbath.\n3. Format the answer in all lowercase per Jeopardy conventions, using the concise, commonly accepted name.",
+        "answer": "black sabbath"
+      },
+      {
+        "augmented": true,
+        "clue": "Category: BIRDS \nClue: Country which is the native habitat of the flightless bird seen here:",
+        "reasoning": "1. The clue asks for the country that is the native habitat of a specific flightless bird.\n2. Since no image is provided, we rely on the most iconic flightless bird-country pair commonly featured in Jeopardy! clues: the kiwi, which is endemic and strongly associated with New Zealand.\n3. New Zealand is the sole native habitat of the kiwi, a well-known flightless bird.\n4. Format the answer in all lowercase as required.",
+        "answer": "new zealand"
+      },
+      {
+        "augmented": true,
+        "clue": "Category: TELEVISION HISTORY \nClue: He was named to the CBS board of directors after he gave up his news anchor position to Dan Rather",
+        "reasoning": "1. Parse the clue: Identify a former CBS news anchor who was succeeded by Dan Rather and later joined the CBS board of directors.\n2. Check category fit: The subject is a key figure in television news, which aligns with the Television History category.\n3. Recall the precise answer: Walter Cronkite was the long-time anchor of the CBS Evening News, stepped down in 1981 with Dan Rather taking his place, and was subsequently named to the CBS board.\n4. Format the answer in all lowercase as required.",
+        "answer": "walter cronkite"
+      }
+    ],
+    "signature": {
+      "instructions": "You are a Jeopardy! champion. Given a category and a clue, provide the\nexact answer that belongs in the category and is described by the clue.\n\nCritical rules for your answer:\n- Use ALL LOWERCASE letters only\n- Match the Jeopardy convention: give the most common, concise form of the\n  answer (e.g., \"nascar\" not \"the national association for stock car auto racing\")\n- Preserve articles like \"the\" or \"a\" ONLY when they are part of the standard\n  name (e.g., \"the white house\", \"a midsummer night's dream\")\n- Preserve apostrophes as they appear in standard spelling (e.g., \"o'leander\",\n  \"hadrian's wall\", \"st. peter's\")\n- Use abbreviations if that is the standard form (e.g., \"j.s. bach\" not\n  \"johann sebastian bach\", \"fdr\" not \"franklin delano roosevelt\")\n- Give the EXACT answer, not a description or elaboration\n\nThink step by step:\n1. Parse the clue: what specific entity, fact, or concept is being asked for?\n2. Use the category as a constraint: does your candidate answer fit this category?\n3. Recall the precise answer — use the most commonly accepted short form\n4. Format: all lowercase, no trailing punctuation, keep apostrophes",
+      "fields": [
+        {
+          "prefix": "Clue:",
+          "description": "The Jeopardy clue describing the answer"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "Step-by-step reasoning to derive the answer"
+        },
+        {
+          "prefix": "Answer:",
+          "description": "The exact answer in all lowercase letters, matching Jeopardy conventions"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.12",
+      "dspy": "3.2.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}

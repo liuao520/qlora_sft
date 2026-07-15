@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Datasets (sensitive — do NOT commit)
+gemma4_dataset/
+gemma_dataset_old/
+qwen35_dataset/
+dataset.jsonl
+format.json
+prompt_optimizer/data/
+04_长安/
+数据应用部长安数据集.xlsx
+
+# Project specific
+*.7z
+*.zip
+*.rar
+04_长安/
+数据应用部长安数据集.xlsx
+.claude/
+output/
+checkpoints/
+logs/
+wandb/

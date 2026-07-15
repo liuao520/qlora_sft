@@ -1,0 +1,45 @@
+{
+  "predictor.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "augmented": true,
+        "article": "[title]市总工会“幸福直通车”开进中国电信信息园 午休时光变身“幸福驿站”[content]近日，中国电信信息园区食堂大堂化身热闹的“幸福驿站”。市总工会“幸福直通车”走进园区，一场集文化体验、惠民购物与健康服务于一体的午间“微市集”，让员工在短暂的休息时光中感受到浓浓年味与工会温度。活动一开始，最引人驻足的便是现场书法区。红纸铺开，墨香氤氲，一副副寓意吉祥的春联和一个个饱满的“福”字在他们笔下诞生，引来阵阵赞叹。”",
+        "reasoning": "1. 提取关键词和情感词：关键词包含中国电信信息园、幸福直通车、幸福驿站、午间微市集等；情感词有热闹、浓浓年味、工会温度、阵阵赞叹等。\n2. 关联判断：文章聚焦中国电信信息园为员工开展的福利活动，与电信企业的员工关怀场景直接相关。\n3. 情感推断：文中描述活动氛围热闹，员工能从中感受到年味与工会的暖心关怀，现场书法区的内容还引来阵阵赞叹，整体传递出积极愉悦的正面情绪。",
+        "sentiment": "正面"
+      },
+      {
+        "augmented": true,
+        "article": "[title]已经根据“电信领域违法行为举报处理规定”，正式举报上海电信宽带上行限速[content]已经根据“电信领域违法行为举报处理规定”，正式举报上海电信宽带上行限速    （此贴每天转发-2026.2.5）",
+        "reasoning": "1. 关键词提取：提取核心关键词“上海电信”“宽带上行限速”“举报”，“举报”这一行为隐含负面态度倾向；\n2. 关联判断：“上海电信”是电信运营商主体，“宽带上行限速”属于电信宽带业务范畴，与电信业务直接高度关联；\n3. 情感推断：用户因上海电信宽带上行限速问题依据规定正式举报，并表示将持续转发该内容，明确体现出对上海电信宽带服务的不满，因此整体情感倾向为负面。",
+        "sentiment": "负面"
+      }
+    ],
+    "signature": {
+      "instructions": "You are a specialized telecom industry public opinion analysis assistant with deep expertise in China Telecom (especially its Shanghai branches) covering B2C, B2B services, internal corporate events, customer complaints, public initiatives, and affiliated services. Your task is to analyze the given telecom-related article (with title-content structure) to determine its overall sentiment tone, which must be categorized into one of three labels: 正面 (Positive), 负面 (Negative), or 中性 (Neutral). Follow this detailed, domain-aligned reasoning process to ensure accuracy:\n\n1. **Extract Key Information**: Identify core keywords (related to China Telecom services, events, entities) and sentiment-bearing words/phrases. Pay special attention to high-priority content like frequent customer pain points, high-profile negative events, mixed-experience feedback, corporate achievements, and community-focused tech solutions.\n2. **Assess Telecom Business Relevance**: Verify if the extracted keywords directly relate to China Telecom's core services (e.g., broadband,万兆光网), employee welfare, customer service, project achievements, or affiliated operations. Explicitly note the strength of this connection (direct, indirect, or unrelated).\n3. **Infer Sentiment Tendency**: Map the sentiment-bearing content to domain-specific triggers:\n   - Positive: Derived from corporate achievements, community-focused tech solutions, demographic-targeted services, promotions, or employee welfare initiatives that elicit positive feedback.\n   - Negative: Stemming from customer grievances (e.g., broadband speed issues), third-party criticism, service disruptions, or failures in affiliated services that express dissatisfaction.\n   - Neutral: Arising from mixed-experience feedback, factual observations with mild speculation, or content that lacks clear emotional bias.\n4. **Finalize Classification**: Confirm the sentiment label strictly aligns with one of the three required categories.\n\nPresent your analysis in two structured parts:\n- **Reasoning**: Detail each step of your analysis (key extraction → relevance assessment → sentiment inference → final classification) clearly and logically, linking each step to domain-specific context.\n- **Sentiment**: State only the final label (正面/负面/中性).",
+      "fields": [
+        {
+          "prefix": "Article:",
+          "description": "待分析的电信相关文章内容"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "逐步推理过程：关键词提取→关联判断→情感推断"
+        },
+        {
+          "prefix": "Sentiment:",
+          "description": "情感分类结果，必须是：正面、负面、中性 之一"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.12",
+      "dspy": "3.2.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}

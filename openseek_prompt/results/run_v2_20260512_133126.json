@@ -1,0 +1,112 @@
+{
+  "timestamp": "20260512_133126",
+  "version": "v2_improved_instruction",
+  "v1_baseline": {
+    "accuracy": 0.645,
+    "partial_match_rate": 0.195,
+    "effective_score": 0.743
+  },
+  "v2_results": [
+    {
+      "accuracy": 0.665,
+      "partial_match_rate": 0.15,
+      "effective_score": 0.74,
+      "total": 200,
+      "exact_matches": 133,
+      "partial_matches": 30,
+      "phase": "v2_zero_shot"
+    },
+    {
+      "accuracy": 0.675,
+      "partial_match_rate": 0.18,
+      "effective_score": 0.765,
+      "total": 200,
+      "exact_matches": 135,
+      "partial_matches": 36,
+      "phase": "v2_bootstrap_6demos"
+    },
+    {
+      "accuracy": 0.67,
+      "partial_match_rate": 0.185,
+      "effective_score": 0.7625,
+      "total": 200,
+      "exact_matches": 134,
+      "partial_matches": 37,
+      "phase": "v2_bootstrap_8demos"
+    }
+  ],
+  "demos_6": [
+    {
+      "clue": "Category: WEIGHTS & MEASURES \nClue: 1.5 ounces is equal to a jigger or one of these units--but Bartender, a little extra is always OK",
+      "reasoning": "1. Parse the clue: The question asks for a unit of measure equal to 1.5 ounces, equivalent to a jigger, and referenced in a bartending context.\n2. Check category fit: This unit falls under Weights & Measures as it's a standard volume measurement for beverages.\n3. Recall the precise answer: A standard \"shot\" is widely recognized as a 1.5-ounce unit, matching the jigger measurement mentioned.\n4. Format: Convert to all lowercase as required, with no extra punctuation.",
+      "answer": "shot"
+    },
+    {
+      "clue": "Category: FISHY SPORTSMEN \nClue: This former UConn guard got a change of scenery in 2007 & won a championship ring with the Celtics",
+      "reasoning": "1. The clue asks for a former UConn basketball guard who joined the Celtics in 2007 and won a championship ring, fitting the \"Fishy Sportsmen\" category.\n2. Recall that Ray Allen, a UConn alum, was part of the Celtics' 2007 offseason acquisitions that led to the 2008 NBA championship.\n3. The category ties in because \"ray\" refers to a type of fish, making him a \"fishy sportsman.\"\n4. Format the answer as all lowercase, concise form.",
+      "answer": "ray allen"
+    },
+    {
+      "clue": "Category: ROCK OF AGELESS \nClue: He's lasted long enough to be inducted into the Rock & Roll Hall of Fame 3 times, the first with The Yardbirds",
+      "reasoning": "1. Parse the clue: Identify a rock musician inducted into the Rock & Roll Hall of Fame three times, with the first induction tied to the band The Yardbirds.\n2. Recall key details: Eric Clapton was inducted first as a member of The Yardbirds, then with his band Cream, and finally as a solo artist—meeting the three-induction requirement.\n3. Verify fit with the category: As a long-lasting, iconic rock figure, he aligns with the \"Rock of Ageless\" theme.\n4. Format the answer to follow Jeopardy rules: all lowercase, concise form.",
+      "answer": "eric clapton"
+    },
+    {
+      "clue": "Category: ROCK'S FRONTMEN & WOMEN \nClue: Ozzy Osbourne",
+      "reasoning": "1. The category is Rock's Frontmen & Women, so we need to identify the key rock band associated with the named frontman, Ozzy Osbourne.\n2. Recall that Ozzy Osbourne rose to mainstream fame as the lead vocalist (frontman) of the iconic rock/heavy metal band Black Sabbath.\n3. Format the answer in all lowercase per Jeopardy conventions, using the concise, commonly accepted name.",
+      "answer": "black sabbath"
+    },
+    {
+      "clue": "Category: BIRDS \nClue: Country which is the native habitat of the flightless bird seen here:",
+      "reasoning": "1. The clue asks for the country that is the native habitat of a specific flightless bird.\n2. Since no image is provided, we rely on the most iconic flightless bird-country pair commonly featured in Jeopardy! clues: the kiwi, which is endemic and strongly associated with New Zealand.\n3. New Zealand is the sole native habitat of the kiwi, a well-known flightless bird.\n4. Format the answer in all lowercase as required.",
+      "answer": "new zealand"
+    },
+    {
+      "clue": "Category: TELEVISION HISTORY \nClue: He was named to the CBS board of directors after he gave up his news anchor position to Dan Rather",
+      "reasoning": "1. Parse the clue: Identify a former CBS news anchor who was succeeded by Dan Rather and later joined the CBS board of directors.\n2. Check category fit: The subject is a key figure in television news, which aligns with the Television History category.\n3. Recall the precise answer: Walter Cronkite was the long-time anchor of the CBS Evening News, stepped down in 1981 with Dan Rather taking his place, and was subsequently named to the CBS board.\n4. Format the answer in all lowercase as required.",
+      "answer": "walter cronkite"
+    }
+  ],
+  "demos_8": [
+    {
+      "clue": "Category: WEIGHTS & MEASURES \nClue: 1.5 ounces is equal to a jigger or one of these units--but Bartender, a little extra is always OK",
+      "reasoning": "1. The category is Weights & Measures, so we need a specific volume unit relevant to bartending.\n2. The clue notes 1.5 ounces equals a jigger and another unit, with a bartender reference.\n3. Recall that a standard shot in the U.S. is typically 1.5 ounces, matching the jigger's measurement and fitting the context.\n4. Format the answer in all lowercase as required.",
+      "answer": "shot"
+    },
+    {
+      "clue": "Category: FISHY SPORTSMEN \nClue: This former UConn guard got a change of scenery in 2007 & won a championship ring with the Celtics",
+      "reasoning": "1. The clue asks for a former UConn guard who joined the Celtics in 2007 and won a championship ring, fitting the \"Fishy Sportsmen\" category (implying a sportsman with a fish-related name).\n2. Ray Allen is a former UConn basketball guard who was traded to the Boston Celtics in 2007. He won an NBA championship ring with the Celtics in 2008.\n3. The term \"ray\" refers to a type of fish, which aligns with the \"Fishy\" category constraint.\n4. Format the answer in all lowercase as required.",
+      "answer": "ray allen"
+    },
+    {
+      "clue": "Category: ROCK OF AGELESS \nClue: He's lasted long enough to be inducted into the Rock & Roll Hall of Fame 3 times, the first with The Yardbirds",
+      "reasoning": "1. The clue asks for a rock musician inducted into the Rock & Roll Hall of Fame three times, with the first induction being alongside The Yardbirds.\n2. The category \"ROCK OF AGELESS\" points to a long-standing, iconic rock artist who has maintained relevance over time.\n3. Recall that Eric Clapton was a member of The Yardbirds early in his career, later played with Cream, and had a successful solo career—resulting in three separate Hall of Fame inductions.\n4. Format the answer to all lowercase as required.",
+      "answer": "eric clapton"
+    },
+    {
+      "clue": "Category: ROCK'S FRONTMEN & WOMEN \nClue: Ozzy Osbourne",
+      "reasoning": "1. Parse the clue: The clue mentions Ozzy Osbourne, a prominent rock figure, under the category focused on rock frontmen and women. This means we need to identify the iconic rock band he is most famously associated with as a frontman.\n2. Recall that Ozzy Osbourne was the original lead vocalist and frontman of the influential heavy metal band Black Sabbath.\n3. The concise, commonly accepted form of this band name is appropriate for Jeopardy conventions.\n4. Format the answer in all lowercase as required.",
+      "answer": "black sabbath"
+    },
+    {
+      "clue": "Category: BIRDS \nClue: Country which is the native habitat of the flightless bird seen here:",
+      "reasoning": "1. The clue requests the native country of a flightless bird, within the BIRDS category.\n2. A well-known flightless bird endemic to a single country is the kiwi, which is native exclusively to New Zealand.\n3. This matches the requirement of a concise, commonly accepted answer tied to the clue's context.\n4. Format the answer to all lowercase as specified.",
+      "answer": "new zealand"
+    },
+    {
+      "clue": "Category: TELEVISION HISTORY \nClue: He was named to the CBS board of directors after he gave up his news anchor position to Dan Rather",
+      "reasoning": "1. Parse the clue: Identify a former CBS news anchor who relinquished his anchor role to Dan Rather and was subsequently named to the CBS board of directors.\n2. Check category alignment: This figure is a key part of television news history, which fits the TELEVISION HISTORY category.\n3. Recall the precise person: Walter Cronkite was the long-time anchor of the CBS Evening News, and he retired from the anchor position in 1981, with Dan Rather taking over. He was later appointed to the CBS board.\n4. Format the answer: Convert to all lowercase, use the common concise form.",
+      "answer": "walter cronkite"
+    },
+    {
+      "clue": "Category: LITERARY TITLE OCCUPATIONS \nClue: All paths lead to Dr. Chearles Primrose, this title Oliver Goldsmith reverend",
+      "reasoning": "1. First, parse the clue: it references Dr. Charles Primrose, a character from an Oliver Goldsmith literary work, and asks for the occupation that serves as part of the work's title.\n2. Check the category constraint: we need an occupation tied to a literary title, which aligns with the task.\n3. Recall that Oliver Goldsmith's novel centered on Dr. Charles Primrose is \"The Vicar of Wakefield\", where the main character holds the occupation of a vicar.\n4. Confirm the answer is the concise, standard form of the occupation, formatted in all lowercase as required.",
+      "answer": "vicar"
+    },
+    {
+      "clue": "Category: HISTORY \nClue: In June 1987 she became the first British prime minister in the 20th c. elected to 3 straight terms",
+      "reasoning": "1. Parse the clue: The question asks for a female British prime minister who in June 1987 became the first 20th-century British prime minister elected to three consecutive terms.\n2. Category check: This person is a key historical political figure, which fits the HISTORY category.\n3. Recall the answer: Margaret Thatcher won her third general election in June 1987, achieving three straight terms as UK prime minister, a 20th-century first for the office.\n4. Format: Convert to all lowercase, using the common concise form of the name.",
+      "answer": "margaret thatcher"
+    }
+  ]
+}
